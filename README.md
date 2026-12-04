@@ -16,7 +16,7 @@ Now I spend my days on AI agents, the harnesses that keep them honest, and secon
 | :-- | :-- | :-- |
 | [**Zeus**](https://github.com/mysticalsin/Zeus-native) | A voice and screen aware assistant that lives in your Mac's notch. Talk to it, point at things, supervise your coding agents. No telemetry. | Swift |
 | [**TTT**](https://github.com/mysticalsin/TTT) | Token to Time for Claude Code: real time, forecasts, 5h-limit runway and loop alerts, live in your status bar. | JavaScript |
-| [**walteur-engine**](https://github.com/mysticalsin/walteur-engine) | A fail-closed build harness for AI coding agents. Gates default to blocked, and evidence is a recorded command and its exit code. | Shell |
+| [**ManDoc**](https://github.com/mysticalsin/mandoc) | A staff library for PDF, DOCX, PPTX and XLSX. Upload a file, copy one link, see when it is opened. Links expire and can be revoked. | TypeScript, Cloudflare |
 | [**Vision**](https://github.com/mysticalsin/vision) | A secure library for customer videos, with AI understanding and tracked, branded screening links. | TypeScript, Cloudflare |
 | [**Secondary**](https://github.com/mysticalsin/secondary) | An account-scoped second brain for consulting account teams, with a policy decision point and synthetic data. | TypeScript, Cloudflare |
 
